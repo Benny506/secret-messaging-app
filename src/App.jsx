@@ -1,4 +1,4 @@
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import './App.css'
 import AppLayout from './components/AppLayout.jsx'
 import ChatPage from './pages/ChatPage.jsx'
@@ -10,7 +10,7 @@ import AppStateProvider from './state/appState.jsx'
 export default function App() {
   return (
     <AppStateProvider>
-      <BrowserRouter>
+      <HashRouter>
         <Routes>
           <Route element={<AppLayout />}>
             <Route path="/" element={<SetupPage />} />
@@ -20,7 +20,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>
-      </BrowserRouter>
+      </HashRouter>
     </AppStateProvider>
   )
 }
