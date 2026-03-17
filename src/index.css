@@ -1,0 +1,68 @@
+:root {
+  --bg0: #07070a;
+  --bg1: #0a0a10;
+  --text: rgba(255, 255, 255, 0.86);
+  --muted: rgba(255, 255, 255, 0.62);
+  --muted2: rgba(255, 255, 255, 0.46);
+  --border: rgba(255, 255, 255, 0.09);
+  --panel: rgba(15, 15, 20, 0.55);
+  --panel2: rgba(18, 18, 26, 0.72);
+  --shadow: rgba(0, 0, 0, 0.55);
+  --red: #ff2d2d;
+  --red2: #ff3d3d;
+  --redDim: rgba(255, 45, 45, 0.16);
+  --ok: rgba(58, 255, 153, 0.75);
+  --warn: rgba(255, 203, 78, 0.8);
+  --bad: rgba(255, 88, 88, 0.85);
+
+  --sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font: 16px/150% var(--sans);
+  letter-spacing: 0.2px;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg0);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1400px 700px at 20% 10%, rgba(255, 45, 45, 0.14), transparent 60%),
+    radial-gradient(900px 450px at 78% 18%, rgba(255, 45, 45, 0.08), transparent 58%),
+    radial-gradient(950px 500px at 30% 95%, rgba(255, 45, 45, 0.06), transparent 60%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(255, 45, 45, 0.32);
+  color: rgba(255, 255, 255, 0.96);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+a {
+  color: inherit;
+}
