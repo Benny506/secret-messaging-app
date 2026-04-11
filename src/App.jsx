@@ -1,6 +1,7 @@
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import './App.css'
 import AppLayout from './components/AppLayout.jsx'
+import LandingPage from './pages/LandingPage.jsx'
 import ChatPage from './pages/ChatPage.jsx'
 import LobbyPage from './pages/LobbyPage.jsx'
 import PairingPage from './pages/PairingPage.jsx'
@@ -13,7 +14,8 @@ export default function App() {
       <HashRouter>
         <Routes>
           <Route element={<AppLayout />}>
-            <Route path="/" element={<SetupPage />} />
+            <Route path="/" element={<LandingPage />} />
+            <Route path="/setup" element={<SetupPage />} />
             <Route path="/lobby" element={<LobbyPage />} />
             <Route path="/pairing/:peerKey" element={<PairingPage />} />
             <Route path="/chat/:peerKey" element={<ChatPage />} />
